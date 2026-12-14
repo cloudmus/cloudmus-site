@@ -20,7 +20,8 @@ const swapDownloadButtons = id => {
   [a.dataset.asset, b.dataset.asset] = [b.dataset.asset, a.dataset.asset];
 };
 const isMac = () => /Macintosh|Mac OS X/.test(navigator.userAgent) && navigator.maxTouchPoints < 2;
-const isLinux = () => /Linux|X11/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent);
+const isAndroid = () => /Android/.test(navigator.userAgent);
+const isLinux = () => /Linux|X11/.test(navigator.userAgent) && !isAndroid();
 // The visitor's download card gets the accent and the primary button.
 const markCurrentCard = os => {
   document.querySelectorAll('.dl-card[data-os]').forEach(card => {
@@ -56,7 +57,7 @@ const pickMacAsset = async () => {
 // The page works without this (static fallbacks point at /releases/latest).
 const RELEASE_API = 'https://api.github.com/repos/cloudmus/cloudmus/releases/latest';
 const RELEASE_CACHE_KEY = 'cloudmus.release', RELEASE_TTL = 10 * 60 * 1000;
-const ASSET_PATTERNS = { windows: /-Setup\.exe$/i, 'mac-arm64': /-arm64\.dmg$/i, 'mac-x64': /-x86_64\.dmg$/i, linux: /\.AppImage$/i };
+const ASSET_PATTERNS = { windows: /-Setup\.exe$/i, 'mac-arm64': /-arm64\.dmg$/i, 'mac-x64': /-x86_64\.dmg$/i, linux: /\.AppImage$/i, android: /-arm64-v8a\.apk$/i };
 
 const readReleaseCache = () => {
   try { return JSON.parse(localStorage.getItem(RELEASE_CACHE_KEY)); } catch { return null; }
@@ -119,7 +120,7 @@ class Landing {
     this.cloudGridRef = ref('cloud-grid');
   }
   init() {
-    const os = isMac() ? 'mac' : isLinux() ? 'linux' : 'windows';
+    const os = isAndroid() ? 'android' : isMac() ? 'mac' : isLinux() ? 'linux' : 'windows';
     if (os !== 'windows') swapDownloadButtons('cta-' + os);
     markCurrentCard(os);
     this.startHero();

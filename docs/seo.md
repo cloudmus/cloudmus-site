@@ -6,8 +6,8 @@ Postponed improvements for search visibility of https://cloudmus.app. Constraint
 
 | Language | Queries |
 |---|---|
-| ru | музыкальный плеер, десктопный плеер, плеер для Яндекс Музыки, плеер для YouTube Music, Яндекс Музыка для Linux, Яндекс Музыка для Mac |
-| en | music player, desktop music player, Yandex Music player, YouTube Music desktop app / player for Windows, macOS and Linux |
+| ru | музыкальный плеер, десктопный плеер, плеер для Яндекс Музыки, плеер для YouTube Music, плеер для Android, Яндекс Музыка для Linux, Яндекс Музыка для Mac |
+| en | music player, desktop music player, Yandex Music player, YouTube Music desktop app / player for Windows, macOS, Linux and Android |
 | de | Musikplayer, Desktop-Musikplayer, Player für YouTube Music |
 | fr | lecteur de musique, lecteur de musique de bureau, lecteur YouTube Music |
 | es | reproductor de música, reproductor de escritorio, reproductor para YouTube Music |
@@ -19,7 +19,7 @@ Done: localized `meta.title` / `meta.description` built around the target querie
 
 Still open:
 
-1. **H1 lead**: keep "CloudMus" as is and add one small grey second line inside the `<h1>` (new key `hero.lead`), e.g. ru «Десктопный музыкальный плеер для Яндекс Музыки, YouTube Music и локальной музыки». Order: CloudMus → lead → orange tagline. This is the only visible change.
+1. **H1 lead**: keep "CloudMus" as is and add one small grey second line inside the `<h1>` (new key `hero.lead`), e.g. ru «Музыкальный плеер для Яндекс Музыки, YouTube Music и локальной музыки». Order: CloudMus → lead → orange tagline. This is the only visible change.
 2. **Release data at build time**: `build.mjs` fetches the latest release and bakes direct links, file names and "version · size" into the HTML (and `softwareVersion` into the JSON-LD); runtime `loadRelease()` keeps updating between deploys.
 3. **Large social card**: 1200×630 localized `og:image` with the slogan and a screenshot, `twitter:card=summary_large_image`.
 4. **Performance**: consider lighter canvas animations on phones (INP).

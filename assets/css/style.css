@@ -106,7 +106,7 @@ a.c-muted{color:#9a8d85}a.c-text{color:#f3ede9}a.c-soft{color:#cfc4bd}a.c-dim{co
 .nav-toggle{display:none}
 .hero-main{min-height:calc(100svh - 84px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(8px,1.8vh,22px);padding:clamp(4px,1.5vh,24px) 0 clamp(16px,3vh,40px)}
 .svc-grid{margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-.dl-grid{margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.dl-grid{margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:16px}
 .dl-btn{margin-top:auto;display:flex;justify-content:center;padding:15px 20px;border-radius:999px;font-weight:700;font-size:15px;text-align:center}
 .dl-btn.btn-primary{background:#ff5a2b;color:#fff;box-shadow:0 10px 32px -10px rgba(255,90,43,.7)}
 .dl-btn.btn-ghost{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#f3ede9}

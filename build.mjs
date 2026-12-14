@@ -47,9 +47,9 @@ const render = lang => {
     const ld = {
       '@context': 'https://schema.org', '@type': 'SoftwareApplication',
       name: 'CloudMus', description: dict['meta.description'], url: urlOf(lang), inLanguage: lang,
-      applicationCategory: 'MultimediaApplication', operatingSystem: 'Windows 10, Windows 11, macOS 12, Linux',
+      applicationCategory: 'MultimediaApplication', operatingSystem: 'Windows 10, Windows 11, macOS 12, Linux, Android 8',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      image: SITE_URL + '/assets/img/og-logo.png', screenshot: SITE_URL + '/assets/img/screenshots/player.webp',
+      image: SITE_URL + '/assets/img/og-logo.png', screenshot: SITE_URL + '/assets/img/screenshots/macos-mainwindow.webp',
       downloadUrl: 'https://github.com/cloudmus/cloudmus/releases/latest', license: 'https://opensource.org/licenses/MIT',
       author: { '@type': 'Person', name: 'Vladislav Navrocky' },
       sameAs: ['https://github.com/cloudmus/cloudmus', 'https://t.me/cloudmus_app'],
